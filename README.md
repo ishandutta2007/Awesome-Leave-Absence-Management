@@ -71,67 +71,67 @@ The global Leave & Absence Management Software market is estimated at **$1.35B�
 
 ## 🔓 Open-Source GitHub Projects
 
-- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
+- **[n8n (`n8n-io/n8n`)](https://github.com/n8n-io/n8n)** [![GitHub_Stars](https://img.shields.io/github/stars/n8n-io/n8n?style=social&color=white)](https://github.com/n8n-io/n8n/stargazers)  
   Fair-code workflow automation platform ideal for building custom Slack/Microsoft Teams/Telegram absence slash-command bots wired to PostgreSQL, Google Calendar, and HRIS webhooks.
 
-- **[Odoo Community Time Off (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
+- **[Odoo Community Time Off (`odoo/odoo`)](https://github.com/odoo/odoo)** [![GitHub_Stars](https://img.shields.io/github/stars/odoo/odoo?style=social&color=white)](https://github.com/odoo/odoo/stargazers)  
   LGPL-3.0 modular open-source ERP and HR suite providing visual team absence calendars, accrual plans, validity periods, and multi-step manager validation.
 
-- **[Cal.com (`calcom/cal.com`)](https://github.com/calcom/cal.com)** [![GitHub stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
+- **[Cal.com (`calcom/cal.com`)](https://github.com/calcom/cal.com)** [![GitHub_Stars](https://img.shields.io/github/stars/calcom/cal.com?style=social&color=white)](https://github.com/calcom/cal.com/stargazers)  
   AGPL-3.0 open-source scheduling infrastructure for syncing approved employee PTO and out-of-office blocks automatically with team scheduling links.
 
-- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
+- **[Frappe HR (`frappe/hrms`)](https://github.com/frappe/hrms)** [![GitHub_Stars](https://img.shields.io/github/stars/frappe/hrms?style=social&color=white)](https://github.com/frappe/hrms/stargazers)  
   GPL-3.0 100% open-source HR and payroll suite featuring earned leave accruals, carry-forwards, leave encashment, compensatory off requests, holiday lists, and a mobile PWA.
 
-- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
+- **[Kimai (`kimai/kimai`)](https://github.com/kimai/kimai)** [![GitHub_Stars](https://img.shields.io/github/stars/kimai/kimai?style=social&color=white)](https://github.com/kimai/kimai/stargazers)  
   AGPL-3.0 self-hosted time-tracking platform with vacation/absence tracking, public holiday calendars, and overtime/time-off-in-lieu (TOIL) balance calculation.
 
-- **[Holidays (`vacanza/holidays`)](https://github.com/vacanza/holidays)** [![GitHub stars](https://img.shields.io/github/stars/vacanza/holidays?style=social&color=white)](https://github.com/vacanza/holidays/stargazers)  
+- **[Holidays (`vacanza/holidays`)](https://github.com/vacanza/holidays)** [![GitHub_Stars](https://img.shields.io/github/stars/vacanza/holidays?style=social&color=white)](https://github.com/vacanza/holidays/stargazers)  
   MIT-licensed Python library generating accurate public, statutory, and regional holiday calendars for 200+ countries and subdivisions—widely embedded in open-source leave engines.
 
-- **[Horilla HR (`horilla/horilla-hr`)](https://github.com/horilla/horilla-hr)** [![GitHub stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
+- **[Horilla HR (`horilla/horilla-hr`)](https://github.com/horilla/horilla-hr)** [![GitHub_Stars](https://img.shields.io/github/stars/horilla/horilla-hr?style=social&color=white)](https://github.com/horilla/horilla-hr/stargazers)  
   LGPL-2.1 self-hosted Django HRMS and Flutter mobile app supporting custom leave types, accrual allocations, absence clash detection, and manager push approvals.
 
-- **[OrangeHRM Open Source (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
+- **[OrangeHRM Open Source (`orangehrm/orangehrm`)](https://github.com/orangehrm/orangehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/orangehrm/orangehrm?style=social&color=white)](https://github.com/orangehrm/orangehrm/stargazers)  
   GPL-3.0 established HR management platform offering configurable leave entitlements, work-week rules, holiday calendars, and React Native mobile approvals.
 
-- **[TimeOff.Management (`timeoff-management/timeoff-management-application`)](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
+- **[TimeOff.Management (`timeoff-management/timeoff-management-application`)](https://github.com/timeoff-management/timeoff-management-application)** [![GitHub_Stars](https://img.shields.io/github/stars/timeoff-management/timeoff-management-application?style=social&color=white)](https://github.com/timeoff-management/timeoff-management-application/stargazers)  
   MIT-licensed open-source web application for managing employee absences, department rules, custom leave types, bank holidays, and iCal calendar feeds.
 
-- **[date-holidays (`commenthol/date-holidays`)](https://github.com/commenthol/date-holidays)** [![GitHub stars](https://img.shields.io/github/stars/commenthol/date-holidays?style=social&color=white)](https://github.com/commenthol/date-holidays/stargazers)  
+- **[date-holidays (`commenthol/date-holidays`)](https://github.com/commenthol/date-holidays)** [![GitHub_Stars](https://img.shields.io/github/stars/commenthol/date-holidays?style=social&color=white)](https://github.com/commenthol/date-holidays/stargazers)  
   ISC-licensed JavaScript/TypeScript library computing worldwide public, bank, and regional holidays by country and state for web and Node.js absence trackers.
 
-- **[Jorani (`bbalet/jorani`)](https://github.com/bbalet/jorani)** [![GitHub stars](https://img.shields.io/github/stars/bbalet/jorani?style=social&color=white)](https://github.com/bbalet/jorani/stargazers)  
+- **[Jorani (`bbalet/jorani`)](https://github.com/bbalet/jorani)** [![GitHub_Stars](https://img.shields.io/github/stars/bbalet/jorani?style=social&color=white)](https://github.com/bbalet/jorani/stargazers)  
   AGPL-3.0 open-source PHP/CodeIgniter leave and overtime management system built for small and medium organizations with multi-level approvals, carry-over balances, and REST APIs.
 
-- **[Sentrifugo (`sapplica/sentrifugo`)](https://github.com/sapplica/sentrifugo)** [![GitHub stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
+- **[Sentrifugo (`sapplica/sentrifugo`)](https://github.com/sapplica/sentrifugo)** [![GitHub_Stars](https://img.shields.io/github/stars/sapplica/sentrifugo?style=social&color=white)](https://github.com/sapplica/sentrifugo/stargazers)  
   GPL-3.0 PHP/Zend open-source HRMS featuring configurable leave management, holiday groups, manager approvals, and automated email notifications.
 
-- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
+- **[IceHrm (`gamonoid/icehrm`)](https://github.com/gamonoid/icehrm)** [![GitHub_Stars](https://img.shields.io/github/stars/gamonoid/icehrm?style=social&color=white)](https://github.com/gamonoid/icehrm/stargazers)  
   Open-source PHP/React HR management platform supporting multi-company leave rules, PTO carry-overs, medical leave document uploads, and approval chains.
 
-- **[Avkash (`zero8dotdev/avkash`)](https://github.com/zero8dotdev/avkash)** [![GitHub stars](https://img.shields.io/github/stars/zero8dotdev/avkash?style=social&color=white)](https://github.com/zero8dotdev/avkash/stargazers)  
+- **[Avkash (`zero8dotdev/avkash`)](https://github.com/zero8dotdev/avkash)** [![GitHub_Stars](https://img.shields.io/github/stars/zero8dotdev/avkash?style=social&color=white)](https://github.com/zero8dotdev/avkash/stargazers)  
   Open-core TypeScript HR and leave API (Bun, Hono, Drizzle, OpenFGA) delivering self-hostable leave approval workflows, regional holiday calendars, Slack integration, and fine-grained RBAC.
 
-- **[OpenHRApp (`mimnets/OpenHRApp`)](https://github.com/mimnets/OpenHRApp)** [![GitHub stars](https://img.shields.io/github/stars/mimnets/OpenHRApp?style=social&color=white)](https://github.com/mimnets/OpenHRApp/stargazers)  
+- **[OpenHRApp (`mimnets/OpenHRApp`)](https://github.com/mimnets/OpenHRApp)** [![GitHub_Stars](https://img.shields.io/github/stars/mimnets/OpenHRApp?style=social&color=white)](https://github.com/mimnets/OpenHRApp/stargazers)  
   Self-hosted React 19, TypeScript, and Supabase HRMS built as an installable mobile/desktop PWA with leave requests, balance tracking, and attendance integration.
 
-- **[shiftplugins (`mike-risky/shiftplugins`)](https://github.com/mike-risky/shiftplugins)** [![GitHub stars](https://img.shields.io/github/stars/mike-risky/shiftplugins?style=social&color=white)](https://github.com/mike-risky/shiftplugins/stargazers)  
+- **[shiftplugins (`mike-risky/shiftplugins`)](https://github.com/mike-risky/shiftplugins)** [![GitHub_Stars](https://img.shields.io/github/stars/mike-risky/shiftplugins?style=social&color=white)](https://github.com/mike-risky/shiftplugins/stargazers)  
   Open-source Mattermost chat plugins enabling employees and managers to request, approve, and inspect team absence and leave balances directly inside team messaging.
 
-- **[Employee-Attendance / AttendEase (`Konete326/Employee-Attendance`)](https://github.com/Konete326/Employee-Attendance)** [![GitHub stars](https://img.shields.io/github/stars/Konete326/Employee-Attendance?style=social&color=white)](https://github.com/Konete326/Employee-Attendance/stargazers)  
+- **[Employee-Attendance / AttendEase (`Konete326/Employee-Attendance`)](https://github.com/Konete326/Employee-Attendance)** [![GitHub_Stars](https://img.shields.io/github/stars/Konete326/Employee-Attendance?style=social&color=white)](https://github.com/Konete326/Employee-Attendance/stargazers)  
   Mobile-responsive Next.js workforce portal offering manager dashboards to approve or reject absence requests, configure holiday calendars, and audit balances.
 
-- **[OfficeOps-WPS (`Gaurav241/OfficeOps-WPS`)](https://github.com/Gaurav241/OfficeOps-WPS)** [![GitHub stars](https://img.shields.io/github/stars/Gaurav241/OfficeOps-WPS?style=social&color=white)](https://github.com/Gaurav241/OfficeOps-WPS/stargazers)  
+- **[OfficeOps-WPS (`Gaurav241/OfficeOps-WPS`)](https://github.com/Gaurav241/OfficeOps-WPS)** [![GitHub_Stars](https://img.shields.io/github/stars/Gaurav241/OfficeOps-WPS?style=social&color=white)](https://github.com/Gaurav241/OfficeOps-WPS/stargazers)  
   Open-source Django workforce productivity suite providing employee leave applications, manager approval workflows, and attendance visibility.
 
-- **[CalendarioLaboral (`Skar25-dev/CalendarioLaboral`)](https://github.com/Skar25-dev/CalendarioLaboral)** [![GitHub stars](https://img.shields.io/github/stars/Skar25-dev/CalendarioLaboral?style=social&color=white)](https://github.com/Skar25-dev/CalendarioLaboral/stargazers)  
+- **[CalendarioLaboral (`Skar25-dev/CalendarioLaboral`)](https://github.com/Skar25-dev/CalendarioLaboral)** [![GitHub_Stars](https://img.shields.io/github/stars/Skar25-dev/CalendarioLaboral?style=social&color=white)](https://github.com/Skar25-dev/CalendarioLaboral/stargazers)  
   Cross-platform .NET MAUI mobile shift and vacation tracking app supporting annual leave quotas, absence patterns, and schedule sharing.
 
-- **[WorkHub (`Alen983/WorkHub`)](https://github.com/Alen983/WorkHub)** [![GitHub stars](https://img.shields.io/github/stars/Alen983/WorkHub?style=social&color=white)](https://github.com/Alen983/WorkHub/stargazers)  
+- **[WorkHub (`Alen983/WorkHub`)](https://github.com/Alen983/WorkHub)** [![GitHub_Stars](https://img.shields.io/github/stars/Alen983/WorkHub?style=social&color=white)](https://github.com/Alen983/WorkHub/stargazers)  
   Self-hosted React, FastAPI, and Docker employee self-service portal for centralized PTO and workforce requests.
 
-- **[HR-Management-and-Geo-Attendance-System (`MadhavPruthi/HR-Management-and-Geo-Attendance-System`)](https://github.com/MadhavPruthi/HR-Management-and-Geo-Attendance-System)** [![GitHub stars](https://img.shields.io/github/stars/MadhavPruthi/HR-Management-and-Geo-Attendance-System?style=social&color=white)](https://github.com/MadhavPruthi/HR-Management-and-Geo-Attendance-System/stargazers)  
+- **[HR-Management-and-Geo-Attendance-System (`MadhavPruthi/HR-Management-and-Geo-Attendance-System`)](https://github.com/MadhavPruthi/HR-Management-and-Geo-Attendance-System)** [![GitHub_Stars](https://img.shields.io/github/stars/MadhavPruthi/HR-Management-and-Geo-Attendance-System?style=social&color=white)](https://github.com/MadhavPruthi/HR-Management-and-Geo-Attendance-System/stargazers)  
   Apache-2.0 Flutter mobile workforce app featuring push-notification leave approvals.
 
 **🛠️ Frameworks for building custom systems**: Combine **TimeOff.Management / Jorani** or **Frappe HR / Horilla HR** (for core leave balances & accruals) with **vacanza/holidays / date-holidays** (for regional holiday rules), **n8n** (for Slack/Teams approval bots), and **iCal / CalDAV** feeds for a complete, self-hosted leave and absence management platform.
@@ -167,3 +167,12 @@ Thank you for exploring **Awesome Leave & Absence Management**! 🙏 If you foun
 - ☕ **[Buying me a coffee via GitHub Sponsors](https://github.com/sponsors/ishandutta2007)**
 
 ## ⚠️ Disclaimer
+
+## Star History
+
+<a href="https://star-history.com/#ishandutta2007/Awesome-Leave-Absence-Management&Timeline" align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/ishandutta2007_Awesome-Leave-Absence-Management_growth.svg">
+    <img alt="Star History Chart" src="assets/ishandutta2007_Awesome-Leave-Absence-Management_growth.svg">
+  </picture>
+</a>
